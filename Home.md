@@ -1,3 +1,3 @@
 Welcome to the qso wiki!
 
-[BNF]
+[[BNF]]

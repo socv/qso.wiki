@@ -37,7 +37,7 @@ EXPR25 : "(" EXPR1 ")" | "{" EXPR1 "}" | "[" EXPR1 "]" | EXPR26
 EXPR26 : ["::"] PRIM
 PRIM : C_RETURN | C_DEF | C_LAST | C_NEXT | "self" | LITERAL | IDENTIFIER
 LITERAL : STRING | NUMERIC
-NUMERIC : /(0|[1-9][0-9]*)(\\.[0-9]*[eE][-+]?[0-9]+)?|0[0-7]+|0x[0-9a-fA-F]+/
+NUMERIC : /(0|[1-9][0-9]*)(\.[0-9]*[eE][-+]?[0-9]+)?|0[0-7]+|0x[0-9a-fA-F]+/
 IDENTIFIER : /[\x80-\xff_A-Za-z@$][\x80-\xff_0-9A-Za-z]*[?!]?/
 STRING : '"' ('\\' | '\"' | ... )* '"'
        | "'" ("\\" | "\'" | ... )* "'"
